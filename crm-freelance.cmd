@@ -1,0 +1,1 @@
+cd C:\projects\crm-freelance && npm run dev
